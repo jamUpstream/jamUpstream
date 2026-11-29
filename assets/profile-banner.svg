@@ -18,7 +18,7 @@
 
   <g transform="translate(205 54)">
     <text x="0" y="62" font-family="Arial Black, Arial, sans-serif" font-size="60" font-weight="900" letter-spacing="-2" fill="#111016">JAMES</text>
-    <g transform="translate(218 0)">
+    <g transform="translate(250 0)">
       <rect x="9" y="9" width="332" height="78" fill="#111016" />
       <rect width="332" height="78" fill="#ff4fa3" stroke="#111016" stroke-width="6" />
       <text x="166" y="58" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="49" font-weight="900" letter-spacing="-2" fill="#111016">TERCENIO</text>
