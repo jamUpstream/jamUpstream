@@ -4,7 +4,7 @@
 
 # James Tercenio
 
-I build web applications and automate business workflows, with a focus on lead intake, CRM integrations, and reporting.
+I build web and mobile apps and automate business workflows. My automation work focuses on lead intake, CRM integrations, and reporting.
 
 **[Portfolio](https://jam-isdev.vercel.app/)** · **[Email](mailto:jamtercenio1223@gmail.com)**
 
@@ -55,6 +55,14 @@ An offline-first typing test with a standalone TypeScript engine, local performa
 [![KEYSMASH typing test showing quote practice mode](assets/keysmash-preview.webp)](https://keysmash-type.vercel.app/)
 
 **[Live app](https://keysmash-type.vercel.app/)** · **[Source code](https://github.com/jamUpstream/keysmash)**
+
+### Blip
+
+An offline-first notes app for capturing a thought quickly, with tags, search, and reminders.
+
+[![Blip concept mockup showing the notes list, editor, and share screen](assets/blip-concept.webp)](https://jam-isdev.vercel.app/work/blip)
+
+*Concept mockup generated with ImageGen.* **[See Blip and its app screenshots](https://jam-isdev.vercel.app/work/blip)**
 
 ### Lead intake & CRM integrations
 
