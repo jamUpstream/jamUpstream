@@ -4,25 +4,72 @@
 
 # James Tercenio
 
-I build web and mobile apps and automate business workflows. My automation work focuses on lead intake, CRM integrations, and reporting.
+I design and build web and mobile apps. I also automate lead intake, CRM updates, and reporting for business teams.
 
 **[Portfolio](https://jam-isdev.vercel.app/)** · **[Email](mailto:jamtercenio1223@gmail.com)**
 
-## What I do
+## Selected work
 
-- **Web development** — Build responsive applications, integrate APIs, and test critical user flows.
-- **Workflow automation** — Connect forms, spreadsheets, and CRMs to reduce manual data entry. My Make.com and Zapier workflows processed 200–300 leads per campaign and cut manual data entry by about 35%. [Portfolio experience](https://jam-isdev.vercel.app/#experience)
-- **CRM and reporting** — Sync contact and lead records, automate follow-up, and build dashboards that show what was processed and what needs attention.
+### KEYSMASH
+
+A browser typing test with live speed and accuracy, personal stats, and optional leaderboards.
+
+<a href="https://keysmash-type.vercel.app/"><img src="assets/keysmash-og.webp" width="480" alt="KEYSMASH typing test with a live timer, speed, and accuracy" /></a>
+
+[Live app](https://keysmash-type.vercel.app/) · [Source code](https://github.com/jamUpstream/keysmash) · [Project details](https://jam-isdev.vercel.app/work/keysmash)
+
+### Blip
+
+An offline-first notes app that opens ready to type, with tags, search, and reminders.
+
+<a href="https://jam-isdev.vercel.app/work/blip"><img src="assets/blip-og.webp" width="480" alt="Blip notes list with search and a pinned note" /></a>
+
+[Project details](https://jam-isdev.vercel.app/work/blip)
+
+### Coinfess
+
+A mobile spending journal with searchable entries, optional budgets, and daily streaks.
+
+<a href="https://jam-isdev.vercel.app/work/coinfess"><img src="assets/coinfess-og.webp" width="480" alt="Coinfess dashboard with a balance, spending shortcuts, and calendar" /></a>
+
+[Project details](https://jam-isdev.vercel.app/work/coinfess)
+
+### Yapper
+
+A mobile messenger with end-to-end encrypted chats, voice calls, and video calls.
+
+<a href="https://jam-isdev.vercel.app/work/yapper"><img src="assets/yapper-og.webp" width="480" alt="Yapper inbox with message requests, archived chats, and recent conversations" /></a>
+
+[Project details](https://jam-isdev.vercel.app/work/yapper)
+
+### Zest
+
+A Pomodoro-style focus timer with task planning, adjustable breaks, and weekly reports.
+
+<a href="https://jam-isdev.vercel.app/work/zest"><img src="assets/zest-og.webp" width="480" alt="Zest focus timer with a task prompt and a 15-minute countdown" /></a>
+
+[Project details](https://jam-isdev.vercel.app/work/zest)
+
+## Workflow automation
+
+My Make.com and Zapier workflows processed 200–300 leads per campaign and cut manual data entry by about 35%.
+
+- **Penot Estimate App** syncs leads from a glazing estimate tool to GoHighLevel through webhooks.
+- **Automated Lead Intake & Follow-Up** captures real estate inquiries in Jotform, sends personalized follow-up emails, and logs each send status in Google Sheets.
+
+[See my experience](https://jam-isdev.vercel.app/#experience)
 
 ## Stack & tools
 
-**Web development**
+**Web & mobile development**
 
 ![TypeScript](assets/badges/typescript.svg)
 ![React](assets/badges/react.svg)
 ![Next.js](assets/badges/nextjs.svg)
 ![Node.js](assets/badges/nodejs.svg)
 ![Tailwind CSS](assets/badges/tailwindcss.svg)
+
+Mobile: React Native and Expo.
 
 **Data, testing & deployment**
 
@@ -43,30 +90,3 @@ I build web and mobile apps and automate business workflows. My automation work 
 
 [![GoHighLevel (GHL)](assets/badges/highlevel.svg)](https://www.gohighlevel.com/)
 [![Brevo](assets/badges/brevo.svg)](https://www.brevo.com/)
-
-Other platforms in this space include [HubSpot CRM](https://www.hubspot.com/products/crm), [Pipedrive](https://www.pipedrive.com/), and [ActiveCampaign](https://www.activecampaign.com/).
-
-## Selected work
-
-### KEYSMASH
-
-An offline-first typing test with a standalone TypeScript engine, local performance history, and optional Supabase-powered leaderboards.
-
-[![KEYSMASH typing test showing quote practice mode](assets/keysmash-preview.webp)](https://keysmash-type.vercel.app/)
-
-**[Live app](https://keysmash-type.vercel.app/)** · **[Source code](https://github.com/jamUpstream/keysmash)**
-
-### Blip
-
-An offline-first notes app for capturing a thought quickly, with tags, search, and reminders.
-
-[![Blip concept mockup showing the notes list, editor, and share screen](assets/blip-concept.webp)](https://jam-isdev.vercel.app/work/blip)
-
-*Concept mockup generated with ImageGen.* **[See Blip and its app screenshots](https://jam-isdev.vercel.app/work/blip)**
-
-### Lead intake & CRM integrations
-
-- **Penot Estimate App** — A quoting tool for a glazing business that syncs lead data to GoHighLevel through webhooks.
-- **Automated Lead Intake & Follow-Up** — A real estate inquiry workflow that captures leads from Jotform, sends personalized follow-up emails, and logs each send status in Google Sheets.
-
-**[See both projects in my portfolio](https://jam-isdev.vercel.app/#work)**
